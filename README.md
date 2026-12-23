@@ -50,7 +50,3 @@ Understanding the workings of low-level OS interactions
 Gaining practical experience with C system programming
 
 Mastering use of process control and communication techniques in Unix systems
-
-### License:
-
-This assignment is intended for educational use only
